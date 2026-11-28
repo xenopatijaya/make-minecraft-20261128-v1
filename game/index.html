@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FLIPSTEAD — a voxel isle with an inside-out sky</title>
+<link rel="icon" href="data:,">
+<meta name="description" content="FLIPSTEAD is a 2D voxel sandbox: mine two floating isles, build across the gap and flip gravity to reach six sunshards.">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #060c16; }
+  body { display: grid; place-items: center; }
+  #game {
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: min(100vh, calc(100vw * 9 / 16));
+    display: block;
+    touch-action: none;
+    cursor: crosshair;
+    background: #0b1424;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="FLIPSTEAD: mine two floating block isles, build across the gap and flip gravity to bring up six sunshards"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
